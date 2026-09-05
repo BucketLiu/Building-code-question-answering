@@ -23,6 +23,7 @@ Building-code-question-answering/
 ├── codereader_core_code/        # Core parsing code (CodeReader)
 ├── faiss/                       # Vector index storage
 ├── generation_core_code/        # Retrieval, LLM inference & GUI
+├── qwen_finetuning/             # Qwen-7B LoRA fine-tuning configs & metadata
 └── preprocessing_and_evaluation_core_code/  # Preprocessing & evaluation scripts
 ```
 
