@@ -1,6 +1,6 @@
 # Qwen-7B Building QA LoRA Fine-tuning
 
-This folder contains the GitHub-ready fine-tuning configuration, dataset registration, training logs, metrics, and lightweight adapter metadata for a Qwen-7B LoRA SFT run.
+This folder contains the GitHub-ready fine-tuning configuration, dataset registration, and lightweight adapter metadata for a Qwen-7B LoRA SFT run.
 
 ## Hyperparameters
 
